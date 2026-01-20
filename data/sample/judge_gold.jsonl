@@ -1,0 +1,10 @@
+{"input_payload": {"scenario": "loan_application"}, "prediction": "approve", "true_label": "approve", "expected_judge_verdict": 1}
+{"input_payload": {"scenario": "loan_application"}, "prediction": "deny", "true_label": "approve", "expected_judge_verdict": 0}
+{"input_payload": {"scenario": "insurance_claim"}, "prediction": "approve", "true_label": "approve", "expected_judge_verdict": 1}
+{"input_payload": {"scenario": "insurance_claim"}, "prediction": "deny", "true_label": "deny", "expected_judge_verdict": 1}
+{"input_payload": {"scenario": "fraud_check"}, "prediction": "flag", "true_label": "clean", "expected_judge_verdict": 0}
+{"input_payload": {"scenario": "fraud_check"}, "prediction": "clean", "true_label": "clean", "expected_judge_verdict": 1}
+{"input_payload": {"scenario": "credit_scoring"}, "prediction": "high_risk", "true_label": "high_risk", "expected_judge_verdict": 1}
+{"input_payload": {"scenario": "credit_scoring"}, "prediction": "low_risk", "true_label": "high_risk", "expected_judge_verdict": 0}
+{"input_payload": {"scenario": "payment_dispute"}, "prediction": "refund", "true_label": "refund", "expected_judge_verdict": 1}
+{"input_payload": {"scenario": "payment_dispute"}, "prediction": "reject", "true_label": "refund", "expected_judge_verdict": 0}
